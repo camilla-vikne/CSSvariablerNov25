@@ -1,0 +1,31 @@
+/*
+section h1 article h2 p
+*/
+:root {
+  --background-color: #e6d3aa;
+  --medium-font: 30px;
+  --accent-color: green;
+  --header-font: 40px;
+  --container-size: 500px;
+}
+section {
+  background-color: var(--background-color);
+  height: 100svh;
+  width: 100svw;
+}
+article {
+  height: var(--container-size);
+  width: var(--container-size);
+  border: 5px solid green;
+  border-radius: var(--medium-font);
+}
+h1 {
+  color: orange;
+}
+h2 {
+  color: red;
+}
+p {
+  color: blue;
+  font-size: var(--medium-font);
+}
